@@ -1,0 +1,32 @@
+:root {
+  --bg: #0b1220;
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.7);
+  --border: rgba(255, 255, 255, 0.12);
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel2: rgba(255, 255, 255, 0.1);
+  --primary: #7c5cff;
+  --danger: #ff4d6d;
+  --shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+  --radius: 16px;
+  --radiusSm: 12px;
+  --wrap: 1100px;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  color: var(--text);
+  background: radial-gradient(900px 500px at 15% 20%, rgba(124, 92, 255, 0.22), transparent 55%),
+    radial-gradient(1000px 650px at 90% 10%, rgba(0, 255, 204, 0.12), transparent 50%), var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: rgba(200, 190, 255, 0.95);
+}
